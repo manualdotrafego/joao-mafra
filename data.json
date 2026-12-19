@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T16:36:58Z",
+  "last_updated": "2026-12-19T20:55:45Z",
   "account": {
     "id": "act_615338413578534",
     "name": "CA - João Mafra Lançamento",
@@ -550,22 +550,22 @@
       "vp100": 0
     },
     {
-      "date": "2026-12-19",
-      "spend": 0,
+      "spend": 0.0,
       "impressions": 0,
       "clicks": 0,
       "reach": 0,
       "leads": 0,
-      "ctr": 0,
-      "cpc": 0,
-      "cpm": 0,
+      "ctr": 0.0,
+      "cpc": 0.0,
+      "cpm": 0.0,
       "cpl": 0,
       "lp_conv": 0,
       "hook_rate": 0,
       "vp25": 0,
       "vp50": 0,
       "vp75": 0,
-      "vp100": 0
+      "vp100": 0,
+      "date": "2026-12-19"
     }
   ],
   "campaigns": [
@@ -1112,22 +1112,22 @@
           "vp100": 0
         },
         {
-          "date": "2026-12-19",
-          "spend": 0,
+          "spend": 0.0,
           "impressions": 0,
           "clicks": 0,
           "reach": 0,
           "leads": 0,
-          "ctr": 0,
-          "cpc": 0,
-          "cpm": 0,
+          "ctr": 0.0,
+          "cpc": 0.0,
+          "cpm": 0.0,
           "cpl": 0,
           "lp_conv": 0,
           "hook_rate": 0,
           "vp25": 0,
           "vp50": 0,
           "vp75": 0,
-          "vp100": 0
+          "vp100": 0,
+          "date": "2026-12-19"
         }
       ],
       "adsets": [
