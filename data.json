@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T05:00:58Z",
+  "last_updated": "2026-12-28T15:43:30Z",
   "account": {
     "id": "act_615338413578534",
     "name": "CA - João Mafra Lançamento",
@@ -11,7 +11,7 @@
   },
   "summary": {
     "spend": 1233.75,
-    "impressions": 196133,
+    "impressions": 196144,
     "clicks": 6523,
     "reach": 58617,
     "leads": 837,
@@ -533,7 +533,7 @@
     },
     {
       "spend": 47.95,
-      "impressions": 10279,
+      "impressions": 10283,
       "clicks": 361,
       "reach": 7871,
       "leads": 47,
@@ -551,16 +551,16 @@
     },
     {
       "spend": 2.16,
-      "impressions": 500,
+      "impressions": 507,
       "clicks": 19,
-      "reach": 464,
+      "reach": 470,
       "leads": 3,
-      "ctr": 3.8,
+      "ctr": 3.75,
       "cpc": 0.11,
-      "cpm": 4.32,
+      "cpm": 4.26,
       "cpl": 0.72,
       "lp_conv": 15.8,
-      "hook_rate": 10.2,
+      "hook_rate": 10.1,
       "vp25": 1.8,
       "vp50": 0.8,
       "vp75": 0.6,
@@ -571,7 +571,7 @@
   "campaigns": [
     {
       "spend": 632.86,
-      "impressions": 87967,
+      "impressions": 87969,
       "clicks": 3587,
       "reach": 26341,
       "leads": 571,
@@ -1113,18 +1113,18 @@
         },
         {
           "spend": 0.92,
-          "impressions": 204,
+          "impressions": 206,
           "clicks": 9,
-          "reach": 190,
+          "reach": 192,
           "leads": 3,
-          "ctr": 4.41,
+          "ctr": 4.37,
           "cpc": 0.1,
-          "cpm": 4.51,
+          "cpm": 4.47,
           "cpl": 0.31,
           "lp_conv": 33.3,
-          "hook_rate": 25.0,
+          "hook_rate": 24.8,
           "vp25": 4.4,
-          "vp50": 2.0,
+          "vp50": 1.9,
           "vp75": 1.5,
           "vp100": 0.0,
           "date": "2026-12-28"
@@ -1133,7 +1133,7 @@
       "adsets": [
         {
           "spend": 95.03,
-          "impressions": 10789,
+          "impressions": 10790,
           "clicks": 364,
           "reach": 6129,
           "leads": 67,
@@ -1153,7 +1153,7 @@
           "ads": [
             {
               "spend": 95.03,
-              "impressions": 10789,
+              "impressions": 10790,
               "clicks": 364,
               "reach": 6129,
               "leads": 67,
@@ -1180,7 +1180,7 @@
         },
         {
           "spend": 94.56,
-          "impressions": 12117,
+          "impressions": 12118,
           "clicks": 403,
           "reach": 7107,
           "leads": 67,
@@ -1200,7 +1200,7 @@
           "ads": [
             {
               "spend": 94.56,
-              "impressions": 12117,
+              "impressions": 12118,
               "clicks": 403,
               "reach": 7107,
               "leads": 67,
@@ -1511,7 +1511,7 @@
     },
     {
       "spend": 366.53,
-      "impressions": 60687,
+      "impressions": 60694,
       "clicks": 1308,
       "reach": 18130,
       "leads": 62,
@@ -2035,13 +2035,13 @@
         },
         {
           "spend": 23.75,
-          "impressions": 4207,
+          "impressions": 4211,
           "clicks": 101,
-          "reach": 3243,
+          "reach": 3245,
           "leads": 7,
           "ctr": 2.4,
           "cpc": 0.24,
-          "cpm": 5.65,
+          "cpm": 5.64,
           "cpl": 3.39,
           "lp_conv": 6.9,
           "hook_rate": 0.0,
@@ -2053,13 +2053,13 @@
         },
         {
           "spend": 0.83,
-          "impressions": 151,
+          "impressions": 154,
           "clicks": 8,
-          "reach": 139,
+          "reach": 141,
           "leads": 0,
-          "ctr": 5.3,
+          "ctr": 5.19,
           "cpc": 0.1,
-          "cpm": 5.5,
+          "cpm": 5.39,
           "cpl": 0,
           "lp_conv": 0.0,
           "hook_rate": 0.0,
@@ -2073,7 +2073,7 @@
       "adsets": [
         {
           "spend": 82.18,
-          "impressions": 13341,
+          "impressions": 13346,
           "clicks": 288,
           "reach": 6348,
           "leads": 19,
@@ -2093,7 +2093,7 @@
           "ads": [
             {
               "spend": 82.18,
-              "impressions": 13341,
+              "impressions": 13346,
               "clicks": 288,
               "reach": 6348,
               "leads": 19,
@@ -2120,13 +2120,13 @@
         },
         {
           "spend": 45.79,
-          "impressions": 9964,
+          "impressions": 9966,
           "clicks": 338,
           "reach": 5325,
           "leads": 13,
           "ctr": 3.39,
           "cpc": 0.14,
-          "cpm": 4.6,
+          "cpm": 4.59,
           "cpl": 3.52,
           "lp_conv": 3.8,
           "hook_rate": 0.0,
@@ -2140,13 +2140,13 @@
           "ads": [
             {
               "spend": 45.79,
-              "impressions": 9964,
+              "impressions": 9966,
               "clicks": 338,
               "reach": 5325,
               "leads": 13,
               "ctr": 3.39,
               "cpc": 0.14,
-              "cpm": 4.6,
+              "cpm": 4.59,
               "cpl": 3.52,
               "lp_conv": 3.8,
               "hook_rate": 0.0,
@@ -2827,7 +2827,7 @@
     },
     {
       "spend": 107.88,
-      "impressions": 29524,
+      "impressions": 29526,
       "clicks": 1115,
       "reach": 17377,
       "leads": 162,
@@ -3369,13 +3369,13 @@
         },
         {
           "spend": 0.41,
-          "impressions": 145,
+          "impressions": 147,
           "clicks": 2,
-          "reach": 137,
+          "reach": 139,
           "leads": 0,
-          "ctr": 1.38,
+          "ctr": 1.36,
           "cpc": 0.2,
-          "cpm": 2.83,
+          "cpm": 2.79,
           "cpl": 0,
           "lp_conv": 0.0,
           "hook_rate": 0.0,
@@ -3389,7 +3389,7 @@
       "adsets": [
         {
           "spend": 54.08,
-          "impressions": 15321,
+          "impressions": 15322,
           "clicks": 588,
           "reach": 10531,
           "leads": 90,
@@ -3409,7 +3409,7 @@
           "ads": [
             {
               "spend": 53.69,
-              "impressions": 15139,
+              "impressions": 15140,
               "clicks": 585,
               "reach": 10485,
               "leads": 90,
@@ -3486,7 +3486,7 @@
         },
         {
           "spend": 53.8,
-          "impressions": 14203,
+          "impressions": 14204,
           "clicks": 527,
           "reach": 10080,
           "leads": 72,
@@ -3506,7 +3506,7 @@
           "ads": [
             {
               "spend": 50.99,
-              "impressions": 13292,
+              "impressions": 13293,
               "clicks": 504,
               "reach": 9583,
               "leads": 69,
