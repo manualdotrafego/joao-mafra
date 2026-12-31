@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T13:57:56Z",
+  "last_updated": "2026-12-31T23:12:53Z",
   "account": {
     "id": "act_615338413578534",
     "name": "CA - João Mafra Lançamento",
@@ -10,8 +10,8 @@
     "until": "2026-12-31"
   },
   "summary": {
-    "spend": 1074.79,
-    "impressions": 183549,
+    "spend": 1074.81,
+    "impressions": 183553,
     "clicks": 6156,
     "reach": 57480,
     "leads": 773,
@@ -550,15 +550,15 @@
       "date": "2026-12-30"
     },
     {
-      "spend": 3.37,
-      "impressions": 914,
+      "spend": 3.39,
+      "impressions": 918,
       "clicks": 30,
-      "reach": 843,
+      "reach": 844,
       "leads": 4,
-      "ctr": 3.28,
+      "ctr": 3.27,
       "cpc": 0.11,
       "cpm": 3.69,
-      "cpl": 0.84,
+      "cpl": 0.85,
       "lp_conv": 13.3,
       "hook_rate": 6.9,
       "vp25": 2.0,
@@ -2779,8 +2779,8 @@
       ]
     },
     {
-      "spend": 123.33,
-      "impressions": 34870,
+      "spend": 123.35,
+      "impressions": 34874,
       "clicks": 1339,
       "reach": 20178,
       "leads": 198,
@@ -3321,14 +3321,14 @@
           "date": "2026-12-30"
         },
         {
-          "spend": 0.83,
-          "impressions": 371,
+          "spend": 0.85,
+          "impressions": 375,
           "clicks": 13,
-          "reach": 357,
+          "reach": 359,
           "leads": 3,
-          "ctr": 3.5,
-          "cpc": 0.06,
-          "cpm": 2.24,
+          "ctr": 3.47,
+          "cpc": 0.07,
+          "cpm": 2.27,
           "cpl": 0.28,
           "lp_conv": 23.1,
           "hook_rate": 0.0,
@@ -3341,8 +3341,8 @@
       ],
       "adsets": [
         {
-          "spend": 62.13,
-          "impressions": 18260,
+          "spend": 62.14,
+          "impressions": 18261,
           "clicks": 703,
           "reach": 12392,
           "leads": 109,
@@ -3361,8 +3361,8 @@
           "campaign_id": "120258604818020002",
           "ads": [
             {
-              "spend": 61.42,
-              "impressions": 18018,
+              "spend": 61.43,
+              "impressions": 18019,
               "clicks": 699,
               "reach": 12279,
               "leads": 109,
@@ -3438,10 +3438,10 @@
           ]
         },
         {
-          "spend": 61.2,
-          "impressions": 16610,
+          "spend": 61.21,
+          "impressions": 16613,
           "clicks": 636,
-          "reach": 11798,
+          "reach": 11807,
           "leads": 89,
           "ctr": 3.83,
           "cpc": 0.1,
@@ -3458,10 +3458,10 @@
           "campaign_id": "120258604818020002",
           "ads": [
             {
-              "spend": 58.38,
-              "impressions": 15680,
+              "spend": 58.39,
+              "impressions": 15683,
               "clicks": 611,
-              "reach": 11243,
+              "reach": 11251,
               "leads": 86,
               "ctr": 3.9,
               "cpc": 0.1,
